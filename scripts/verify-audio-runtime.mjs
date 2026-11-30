@@ -6,7 +6,7 @@ import { isAbsolute, relative, resolve, sep } from 'node:path';
 
 const root = resolve(import.meta.dirname, '..');
 const manifest = JSON.parse(readFileSync(resolve(root, 'manifest.json'), 'utf8'));
-if (manifest.ffmpegRelease !== '9.0.2' || !/^[a-f0-9]{64}$/.test(manifest.sourceSha256)) {
+if (manifest.ffmpegRelease !== '9.1' || !/^[a-f0-9]{64}$/.test(manifest.sourceSha256)) {
   throw new Error('Audio runtime manifest is incomplete');
 }
 
