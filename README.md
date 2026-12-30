@@ -20,9 +20,9 @@ Use Node.js 24 or newer on the target's native platform. Install:
   diffutils, pkgconf and gnupg. `MSYS2_ROOT` selects the MSYS2 installation.
 
 ```sh
-rtk node --test tests/*.test.mjs
-rtk node scripts/build-runtime.mjs aarch64-apple-darwin
-rtk node scripts/package-runtime.mjs aarch64-apple-darwin
+node --test tests/*.test.mjs
+node scripts/build-runtime.mjs aarch64-apple-darwin
+node scripts/package-runtime.mjs aarch64-apple-darwin
 ```
 
 Builds verify official FFmpeg checksums/signatures and codec source hashes.
